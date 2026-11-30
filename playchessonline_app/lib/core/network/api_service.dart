@@ -6,7 +6,7 @@ class ApiService {
       : baseUrl = baseUrl ??
             const String.fromEnvironment(
               'API_BASE_URL',
-              defaultValue: 'http://localhost:4000',
+              defaultValue: 'https://playchessonline-server.onrender.com',
             );
 
   final String baseUrl;
