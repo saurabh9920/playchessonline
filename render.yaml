@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: playchessonline-server
+    runtime: node
+    rootDir: playchessonline_server
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FIREBASE_PROJECT_ID
+        value: playchessonline-prod
+      - key: SUBSCRIPTION_ENFORCEMENT
+        value: "false"
+      - key: CORS_ORIGIN
+        value: "*"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: REFRESH_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false

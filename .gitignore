@@ -1,0 +1,13 @@
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+node_modules/
+playchessonline_server/node_modules/
+playchessonline_admin/node_modules/
+playchessonline_admin/.next/
+playchessonline_app/build/
+playchessonline_app/.dart_tool/
+playchessonline_app/.flutter-plugins-dependencies
+.firebase/

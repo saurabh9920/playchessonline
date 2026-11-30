@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>293465422065-kvl9s2das782meioskljob1e5pdugsi0.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.293465422065-kvl9s2das782meioskljob1e5pdugsi0</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDaLDKbHvjkyveF3Rx7H_OdrLydcbcYdPI</string>
+	<key>GCM_SENDER_ID</key>
+	<string>293465422065</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.playchessonlineApp</string>
+	<key>PROJECT_ID</key>
+	<string>playchessonline-prod</string>
+	<key>STORAGE_BUCKET</key>
+	<string>playchessonline-prod.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false/>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false/>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true/>
+	<key>IS_GCM_ENABLED</key>
+	<true/>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true/>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:293465422065:ios:4126ceabd3811baf80d150</string>
+</dict>
+</plist>

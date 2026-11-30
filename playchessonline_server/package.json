@@ -1,0 +1,29 @@
+{
+  "name": "playchessonline-server",
+  "version": "1.0.0",
+  "description": "Chess.com clone backend server with real-time multiplayer, bots, puzzles, Elo, and game analysis",
+  "main": "src/index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed:all": "node scripts/seedAll.js",
+    "seed:admin": "node scripts/seedAdmin.js",
+    "seed:puzzles": "node scripts/seedPuzzles.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "chess.js": "^1.0.0-beta.8",
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.23.1",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.0.3"
+  }
+}
